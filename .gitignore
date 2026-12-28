@@ -1,0 +1,11 @@
+# build output (regenerate with: node tools/build.js)
+dist/
+index.html
+# packages, archives, local test/run output
+node_modules/
+*.zip
+tests/last-*.json
+screenshots/dev/
+# secrets / local config
+.env
+.env.*

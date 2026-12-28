@@ -1,0 +1,23 @@
+{
+  "core": [
+    "src/core/egp.js",
+    "src/world/islands/coral-bay.js",
+    "src/world/islands/volcanic-test.js",
+    "src/sim/teams.js",
+    "src/world/terrain.js",
+    "src/world/circuit.js",
+    "src/render/mesh.js",
+    "src/render/depth.js",
+    "src/world/structures.js",
+    "src/world/world.js",
+    "src/sim/race-sim.js"
+  ],
+  "browser": [
+    "src/render/terrain-raster.js",
+    "src/render/vegetation.js",
+    "src/render/car.js",
+    "src/render/renderer.js",
+    "src/app/camera.js",
+    "src/app/main.js"
+  ]
+}
